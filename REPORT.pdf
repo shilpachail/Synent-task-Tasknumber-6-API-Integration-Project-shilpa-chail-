@@ -1,0 +1,98 @@
+# Project Report
+
+## GitHub Profile Viewer
+
+
+
+## 1. Introduction
+
+The GitHub Profile Viewer is a web application developed to retrieve and display GitHub user information using the GitHub API. It provides an interactive interface where users can search for any GitHub profile and view details such as personal information, statistics, and repositories.
+
+
+
+## 2. Objective
+
+The objectives of this project are:
+
+* To understand the integration of external APIs
+* To implement asynchronous programming using JavaScript
+* To design a clean and responsive user interface
+* To handle dynamic data rendering in web applications
+
+
+
+## 3. Technologies Used
+
+* HTML: Used for structuring the web page
+* CSS: Used for styling and layout design
+* JavaScript: Used for application logic and API interaction
+* GitHub REST API: Used for fetching real-time user data
+
+
+
+## 4. Methodology
+
+The working of the application is as follows:
+
+1. The user inputs a GitHub username.
+2. A request is sent to the GitHub API using the Fetch API.
+3. The response is processed and converted into JSON format.
+4. Profile details are dynamically displayed on the interface.
+5. Repository data is fetched and rendered below the profile section.
+6. Error handling ensures proper feedback for invalid inputs.
+
+
+
+## 5. Implementation Details
+
+
+ ###5.1 User Interface
+
+The interface is designed using CSS with a focus on clarity and usability. It includes input fields, buttons, and structured sections for displaying profile and repository information.
+
+
+### 5.2 API Integration
+
+The application integrates with the GitHub REST API to fetch user data. Asynchronous operations are handled using async/await to ensure smooth data retrieval.
+
+
+### 5.3 Data Handling
+
+DOM manipulation techniques are used to update elements such as profile details, statistics, and repository lists dynamically.
+
+
+### 5.4 Error Handling
+
+The application checks for invalid usernames and displays an appropriate error message without crashing.
+
+
+
+## 6. Features
+
+* Search functionality for GitHub users
+* Display of user profile information
+* Display of followers, following, and repository count
+* Dynamic listing of repositories
+* Loading indicator for better user experience
+* Error handling mechanism
+
+
+
+## 7. Challenges Faced
+
+* Handling asynchronous API calls effectively
+* Managing UI updates dynamically
+* Designing a clean and user-friendly interface
+* Handling edge cases such as invalid usernames
+
+
+
+## 8. Conclusion
+
+The project demonstrates the practical use of API integration and frontend development concepts. It provides hands-on experience in building interactive web applications and improves understanding of asynchronous programming and dynamic content rendering.
+
+
+
+## 9. Submission Details
+
+The project is submitted via a public GitHub repository containing source code, screenshots, README file, and this report.
