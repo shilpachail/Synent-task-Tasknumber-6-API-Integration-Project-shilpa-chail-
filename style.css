@@ -1,4 +1,4 @@
-/* GLOBAL */
+
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
@@ -7,13 +7,13 @@ body {
   overflow-x: hidden;
 }
 
-/* CONTAINER */
+
 .container {
   text-align: center;
   padding: 50px 20px;
 }
 
-/* TITLE */
+
 h1 {
   font-size: 2.8rem;
   letter-spacing: 1px;
@@ -25,20 +25,19 @@ h1 span {
   -webkit-text-fill-color: transparent;
 }
 
-/* SUBTITLE */
+
 .subtitle {
   color: #94a3b8;
   margin-bottom: 25px;
 }
 
-/* SEARCH BOX */
+
 .search-box {
   display: flex;
   justify-content: center;
   gap: 12px;
 }
 
-/* INPUT */
 input {
   width: 360px;
   padding: 14px;
@@ -55,7 +54,7 @@ input:focus {
   box-shadow: 0 0 15px #7c3aed;
 }
 
-/* BUTTON */
+
 button {
   padding: 14px 22px;
   border-radius: 12px;
@@ -72,7 +71,6 @@ button:hover {
   box-shadow: 0 0 20px #7c3aed;
 }
 
-/* PROFILE CARD */
 .card {
   margin: 40px auto;
   width: 650px;
@@ -91,7 +89,6 @@ button:hover {
   animation: fadeIn 0.6s ease;
 }
 
-/* PROFILE HEADER */
 .profile-header {
   display: flex;
   gap: 20px;
@@ -99,7 +96,7 @@ button:hover {
   align-items: center;
 }
 
-/* AVATAR */
+
 img {
   width: 120px;
   border-radius: 50%;
@@ -115,7 +112,7 @@ img:hover {
   transform: scale(1.1) rotate(3deg);
 }
 
-/* STATS */
+
 .stats {
   display: flex;
   justify-content: space-around;
@@ -138,12 +135,11 @@ img:hover {
   color: #22d3ee;
 }
 
-/* REPO SECTION */
+
 .repo-section {
   margin-top: 40px;
 }
 
-/* REPO CARD */
 .repo-card {
   background: rgba(2, 6, 23, 0.8);
   border: 1px solid #334155;
@@ -161,24 +157,23 @@ img:hover {
   box-shadow: 0 0 15px rgba(124, 58, 237, 0.3);
 }
 
-/* LOADING TEXT */
+
 #loading {
   margin-top: 20px;
   color: #22d3ee;
   animation: pulse 1s infinite;
 }
 
-/* ERROR */
 #error {
   color: #f87171;
 }
 
-/* HIDDEN */
+
 .hidden {
   display: none;
 }
 
-/* ANIMATIONS */
+
 @keyframes fadeIn {
   from {
     opacity: 0;

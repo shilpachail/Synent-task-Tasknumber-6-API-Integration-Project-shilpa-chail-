@@ -29,7 +29,7 @@ The GitHub Profile Viewer is a web-based application that allows users to search
 
 ## Project Structure
 
-GitHub-Profile-Viewer/
+Githubapi/
 │── index.html
 │── style.css
 │── script.js
